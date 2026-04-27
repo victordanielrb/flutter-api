@@ -1,0 +1,4 @@
+node_modules/
+carros.db
+*.db
+.env
